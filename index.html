@@ -1,0 +1,1081 @@
+﻿<!doctype html>
+<html dir="ltr" lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="geo.region" content="US-MI"/>
+  <meta name="geo.placename" content="Berkley"/>
+  <meta name="description" content="At Dental Careers of Michigan, we offer affordable tuition and quality hands-on experience. Dental Assistant Programs in Southfield, Michigan."/>
+  <title>Southfield Dental Assistant Programs | Dental Assistant School</title>
+  <link rel="canonical" href="https://dentalcareersofmichigan.com"/>
+
+  <!-- SEO / OG -->
+  <meta property="og:locale" content="en_US"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Southfield Dental Assistant Programs | Dental Assistant School"/>
+  <meta property="og:url" content="https://dentalcareersofmichigan.com/"/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="wp-content/themes/biziq-gamma/fontawesome-all.css">
+
+  <style>
+    /* ========================================
+       CSS VARIABLES & RESET
+    ======================================== */
+    :root {
+      --primary:    #0a7fa3;
+      --primary-dk: #065e7a;
+      --accent:     #f4a623;
+      --dark:       #0b1f3a;
+      --mid:        #1c3554;
+      --light-bg:   #f5f8fb;
+      --text:       #2c3e50;
+      --text-light: #637588;
+      --white:      #ffffff;
+      --border:     #dde4ec;
+      --radius:     10px;
+      --shadow:     0 4px 24px rgba(10,127,163,.12);
+      --transition: all .3s ease;
+      --nav-h:      70px;
+      --font-head:  'Playfair Display', Georgia, serif;
+      --font-body:  'DM Sans', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ========================================
+       LAYOUT
+    ======================================== */
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ========================================
+       TOP BAR
+    ======================================== */
+    .topbar {
+      background: var(--dark);
+      color: #a8bcd0;
+      font-size: 13px;
+      padding: 8px 0;
+    }
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .topbar a { color: #a8bcd0; transition: var(--transition); }
+    .topbar a:hover { color: var(--accent); }
+    .topbar .topbar-left { display: flex; align-items: center; gap: 18px; }
+    .topbar .topbar-right a {
+      background: var(--accent);
+      color: var(--dark);
+      font-weight: 600;
+      padding: 4px 16px;
+      border-radius: 50px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      transition: var(--transition);
+    }
+    .topbar .topbar-right a:hover { background: #f4b842; color: var(--dark); }
+
+    /* ========================================
+       NAVBAR
+    ======================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--white);
+      box-shadow: 0 2px 12px rgba(0,0,0,.1);
+      height: var(--nav-h);
+    }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: 24px;
+    }
+    .navbar-logo img {
+      height: 46px;
+      width: auto;
+    }
+    .navbar-logo span {
+      font-family: var(--font-head);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary-dk);
+      line-height: 1.2;
+    }
+    .navbar-logo span small {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--text-light);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    /* NAV LINKS */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .nav-links a {
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+      border-radius: 6px;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--primary); background: rgba(10,127,163,.08); }
+    .nav-links .nav-cta {
+      background: var(--primary);
+      color: var(--white) !important;
+      padding: 9px 20px;
+      border-radius: 50px;
+      font-weight: 600;
+      margin-left: 8px;
+      box-shadow: 0 3px 12px rgba(10,127,163,.35);
+    }
+    .nav-links .nav-cta:hover { background: var(--primary-dk) !important; color: var(--white); }
+
+    /* HAMBURGER */
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 6px;
+      background: none;
+      border: none;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--dark);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* Mobile nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      top: var(--nav-h);
+      background: var(--white);
+      z-index: 999;
+      padding: 24px;
+      overflow-y: auto;
+      box-shadow: 0 4px 20px rgba(0,0,0,.15);
+      flex-direction: column;
+      gap: 4px;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      display: block;
+      padding: 13px 16px;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--text);
+      border-radius: 8px;
+      border-bottom: 1px solid var(--border);
+      transition: var(--transition);
+    }
+    .mobile-nav a:last-child { border-bottom: none; }
+    .mobile-nav a:hover { background: var(--light-bg); color: var(--primary); }
+    .mobile-nav .mob-cta {
+      margin-top: 16px;
+      background: var(--primary);
+      color: var(--white) !important;
+      text-align: center;
+      border-radius: 50px;
+      border: none;
+    }
+
+    /* ========================================
+       HERO / SLIDER
+    ======================================== */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, var(--dark) 0%, var(--mid) 50%, var(--primary-dk) 100%);
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('wp-content/uploads/SLDR1.jpg') center/cover no-repeat;
+      opacity: .22;
+    }
+    .hero-pattern {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,.06) 1px, transparent 0);
+      background-size: 40px 40px;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 80px 0;
+    }
+    .hero-content .container { max-width: 700px; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(244,166,35,.18);
+      border: 1px solid rgba(244,166,35,.4);
+      color: var(--accent);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: var(--font-head);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero p {
+      color: rgba(255,255,255,.8);
+      font-size: 17px;
+      margin-bottom: 36px;
+      max-width: 560px;
+    }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary { background: var(--accent); color: var(--dark); box-shadow: 0 4px 20px rgba(244,166,35,.4); }
+    .btn-primary:hover { background: #f4b842; transform: translateY(-1px); box-shadow: 0 6px 24px rgba(244,166,35,.5); }
+    .btn-outline { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,.45); }
+    .btn-outline:hover { background: rgba(255,255,255,.1); border-color: var(--white); }
+
+    /* ========================================
+       NOTICE BANNER
+    ======================================== */
+    .notice-banner {
+      background: linear-gradient(90deg, var(--primary) 0%, var(--primary-dk) 100%);
+      color: var(--white);
+      padding: 22px 0;
+      text-align: center;
+    }
+    .notice-banner p {
+      font-size: 15px;
+      opacity: .95;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    .notice-banner strong { font-weight: 600; }
+
+    /* ========================================
+       SECTIONS — COMMON
+    ======================================== */
+    .section { padding: 80px 0; }
+    .section-sm { padding: 56px 0; }
+    .section-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: var(--font-head);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      color: var(--dark);
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      color: var(--text-light);
+      font-size: 16px;
+      max-width: 580px;
+      line-height: 1.7;
+    }
+    .text-center { text-align: center; }
+    .text-center .section-sub { margin: 0 auto; }
+
+    /* ========================================
+       STATS BAR
+    ======================================== */
+    .stats-bar { background: var(--light-bg); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      padding: 36px 0;
+    }
+    .stat-item {
+      text-align: center;
+      padding: 24px;
+      border-right: 1px solid var(--border);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: var(--font-head);
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--primary);
+      display: block;
+    }
+    .stat-label { font-size: 13px; color: var(--text-light); margin-top: 4px; font-weight: 500; }
+
+    /* ========================================
+       INTRO / ABOUT
+    ======================================== */
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .intro-img {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .intro-img img { width: 100%; height: 380px; object-fit: cover; }
+    .intro-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border: 3px solid rgba(10,127,163,.15);
+      border-radius: 16px;
+    }
+    .badge-card {
+      position: absolute;
+      bottom: -20px;
+      left: -20px;
+      background: var(--white);
+      border-radius: 12px;
+      padding: 16px 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,.14);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .badge-card-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dk));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .badge-card-text strong { display: block; font-size: 17px; font-weight: 700; color: var(--dark); }
+    .badge-card-text span { font-size: 12px; color: var(--text-light); }
+
+    .checklist { margin-top: 24px; display: flex; flex-direction: column; gap: 14px; }
+    .checklist li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .check-icon {
+      width: 22px;
+      height: 22px;
+      background: rgba(10,127,163,.12);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--primary);
+      font-size: 11px;
+    }
+
+    /* ========================================
+       FEATURES CARDS
+    ======================================== */
+    .features-bg { background: var(--dark); }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .feature-card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 14px;
+      padding: 32px 28px;
+      transition: var(--transition);
+    }
+    .feature-card:hover { background: rgba(255,255,255,.1); transform: translateY(-3px); }
+    .feature-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--accent), #f4b842);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--dark);
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+    .feature-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.2rem;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+    .feature-card p { font-size: 14px; color: rgba(255,255,255,.65); line-height: 1.7; }
+
+    /* ========================================
+       CTA BAND
+    ======================================== */
+    .cta-band {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dk) 100%);
+      padding: 64px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-band::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,.05) 1px, transparent 0);
+      background-size: 32px 32px;
+    }
+    .cta-band .container {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .cta-band h2 {
+      font-family: var(--font-head);
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .cta-band p { color: rgba(255,255,255,.75); font-size: 15px; }
+    .btn-white { background: var(--white); color: var(--primary-dk); }
+    .btn-white:hover { background: #e8f4f8; }
+
+    /* ========================================
+       SERVICE AREAS
+    ======================================== */
+    .areas-section { background: var(--light-bg); }
+    .areas-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 56px;
+      align-items: center;
+      margin-top: 48px;
+    }
+    .areas-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 24px;
+    }
+    .areas-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .areas-list li i { color: var(--primary); font-size: 12px; }
+    .areas-img { border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
+    .areas-img img { width: 100%; height: 320px; object-fit: cover; }
+
+    /* ========================================
+       VIDEO SECTION
+    ======================================== */
+    .video-section {
+      background: linear-gradient(135deg, var(--mid) 0%, var(--dark) 100%);
+      padding: 80px 0;
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .video-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 16px 48px rgba(0,0,0,.4);
+      aspect-ratio: 16/9;
+      background: rgba(0,0,0,.3);
+    }
+    .video-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .video-content .section-title { color: var(--white); }
+    .video-content .section-label { color: var(--accent); }
+    .video-content p { color: rgba(255,255,255,.7); margin-bottom: 28px; }
+
+    /* ========================================
+       FOOTER
+    ======================================== */
+    .footer {
+      background: var(--dark);
+      padding: 64px 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    .footer-brand p {
+      color: rgba(255,255,255,.55);
+      font-size: 14px;
+      margin: 16px 0 24px;
+      line-height: 1.7;
+    }
+    .footer-title {
+      font-family: var(--font-head);
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+    .footer a { color: rgba(255,255,255,.6); font-size: 14px; transition: var(--transition); }
+    .footer a:hover { color: var(--accent); }
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: rgba(255,255,255,.6);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+    .footer-contact li i { color: var(--primary); margin-top: 3px; flex-shrink: 0; }
+    .footer-hours td { padding: 5px 0; color: rgba(255,255,255,.6); font-size: 13px; }
+    .footer-hours td:first-child { color: rgba(255,255,255,.4); padding-right: 24px; }
+    .footer-hours tr.today td { color: var(--white); font-weight: 600; }
+    .social-links { display: flex; gap: 10px; margin-top: 20px; }
+    .social-links a {
+      width: 36px;
+      height: 36px;
+      background: rgba(255,255,255,.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,.6);
+      transition: var(--transition);
+      font-size: 14px;
+    }
+    .social-links a:hover { background: var(--primary); color: var(--white); }
+    .footer-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--white) !important;
+      padding: 13px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 14px;
+      margin-top: 4px;
+      transition: var(--transition);
+    }
+    .footer-btn:hover { background: var(--primary-dk) !important; }
+    .footer-copy {
+      padding: 20px 0;
+      text-align: center;
+      color: rgba(255,255,255,.3);
+      font-size: 13px;
+    }
+    .footer-copy a { color: rgba(255,255,255,.4); }
+    .footer-copy a:hover { color: var(--accent); }
+
+    /* ========================================
+       RESPONSIVE
+    ======================================== */
+    @media (max-width: 900px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat-item:nth-child(2) { border-right: none; }
+      .stat-item:nth-child(3) { border-top: 1px solid var(--border); }
+      .stat-item:nth-child(4) { border-top: 1px solid var(--border); border-right: none; }
+
+      .intro-grid,
+      .areas-grid,
+      .video-grid { grid-template-columns: 1fr; gap: 36px; }
+      .intro-img { order: -1; }
+      .badge-card { bottom: 12px; left: 12px; }
+
+      .features-grid { grid-template-columns: 1fr 1fr; }
+
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    }
+
+    @media (max-width: 767px) {
+      .topbar .topbar-left span { display: none; }
+      .nav-links { display: none; }
+      .nav-toggle { display: flex; }
+      .features-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero { min-height: 440px; }
+      .section { padding: 56px 0; }
+    }
+
+    @media (max-width: 480px) {
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .areas-list { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; }
+      .cta-band .container { flex-direction: column; text-align: center; }
+    }
+
+    /* ========================================
+       ANIMATIONS
+    ======================================== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-content .container > * {
+      animation: fadeUp .7s ease both;
+    }
+    .hero-content .container > *:nth-child(1) { animation-delay: .1s; }
+    .hero-content .container > *:nth-child(2) { animation-delay: .25s; }
+    .hero-content .container > *:nth-child(3) { animation-delay: .4s; }
+    .hero-content .container > *:nth-child(4) { animation-delay: .55s; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================
+       TOP BAR
+  ============================ -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span><i class="fas fa-map-marker-alt"></i> 28437 Greenfield Rd, Southfield, MI 48076</span>
+        <a href="tel:2484231100"><i class="fas fa-phone"></i> (248) 423-1100</a>
+      </div>
+      <div class="topbar-right">
+        <a href="apply/">Apply Now →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================
+       NAVBAR
+  ============================ -->
+  <header class="navbar" role="banner">
+    <div class="container">
+      <a href="/" class="navbar-logo" style="display:flex;align-items:center;gap:12px;">
+        <img src="wp-content/uploads/DuncanDarylLogo.png" alt="Dental Careers Of Michigan" onerror="this.style.display='none'">
+        <span>Dental Careers<small>of Michigan</small></span>
+      </a>
+
+      <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <a href="/" class="active">Home</a>
+        <a href="program/">Our Program</a>
+        <a href="choose-dcmi/">Why DCMI?</a>
+        <a href="about-us/">About Us</a>
+        <a href="reviews/">Reviews</a>
+        <a href="feedback/">Feedback</a>
+        <a href="contact-us/">Contact Us</a>
+        <a href="apply/" class="nav-cta"><i class="fas fa-pen"></i> Apply Now</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open'); this.querySelector('.fa-bars') && this.querySelector('.fa-bars').classList.toggle('fa-times')">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" role="navigation">
+    <a href="/">Home</a>
+    <a href="program/">Our Program</a>
+    <a href="choose-dcmi/">Why DCMI?</a>
+    <a href="about-us/">About Us</a>
+    <a href="reviews/">Reviews</a>
+    <a href="feedback/">Feedback</a>
+    <a href="contact-us/">Contact Us</a>
+    <a href="apply/" class="mob-cta">Apply Now</a>
+  </div>
+
+  <!-- ============================
+       HERO
+  ============================ -->
+  <section class="hero">
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="container">
+        <div class="hero-badge">
+          <i class="fas fa-star"></i> Southfield's Premier Dental School
+        </div>
+        <h1>Southfield's Center for<br><span>Studies in Smile Support</span></h1>
+        <p>Become a Certified Dental Assistant in just <strong>10 weeks</strong>. Hands-on training with real patients, affordable tuition, and job placement assistance.</p>
+        <div class="hero-btns">
+          <a href="tel:2484231100" class="btn btn-primary">
+            <i class="fas fa-phone"></i> Call (248) 423-1100
+          </a>
+          <a href="program/" class="btn btn-outline">
+            View Our Program <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       NOTICE BANNER
+  ============================ -->
+  <div class="notice-banner">
+    <div class="container">
+      <p>At Dental Careers of Michigan, we offer <strong>affordable tuition</strong> and quality hands-on experience. We keep our tuition rates low to ensure a career in the dental field is within reach for anyone.</p>
+    </div>
+  </div>
+
+  <!-- ============================
+       STATS
+  ============================ -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">10</span>
+          <span class="stat-label">Week Program</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Hands-On Training</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Sessions Per Year</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">★4.9</span>
+          <span class="stat-label">Student Rating</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================
+       INTRO
+  ============================ -->
+  <section class="section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-img">
+          <img src="wp-content/uploads/500-teaching.jpg" alt="Dental assistant training at DCMI" onerror="this.src='https://placehold.co/600x380/0a7fa3/white?text=DCMI+Training'">
+          <div class="badge-card">
+            <div class="badge-card-icon"><i class="fas fa-certificate"></i></div>
+            <div class="badge-card-text">
+              <strong>Certified Program</strong>
+              <span>Dental Assisting Certificate</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <span class="section-label">About Our Program</span>
+          <h2 class="section-title">Dental Assistant Programs in Southfield, Michigan</h2>
+          <p class="section-sub">Dental Careers of Michigan provides 10-week intensive dental education courses, assisting students in recognizing their ambition to be a dental assistant. Our course offers hands-on learning with real patients, while replicating the feel of a dental office setting.</p>
+          <ul class="checklist">
+            <li>
+              <div class="check-icon"><i class="fas fa-check"></i></div>
+              <span>Affiliated with an actual dental practice — get real-world office experience from day one.</span>
+            </li>
+            <li>
+              <div class="check-icon"><i class="fas fa-check"></i></div>
+              <span>Job placement services and externship options included to help launch your career.</span>
+            </li>
+            <li>
+              <div class="check-icon"><i class="fas fa-check"></i></div>
+              <span>Fall, winter, and spring classes — register at the time most convenient for you.</span>
+            </li>
+            <li>
+              <div class="check-icon"><i class="fas fa-check"></i></div>
+              <span>Hands-on training with actual patients, not dummies — real experience from day one.</span>
+            </li>
+          </ul>
+          <div style="margin-top:32px;">
+            <a href="contact-us/" class="btn btn-primary">Contact Us for Enrollment <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FEATURES
+  ============================ -->
+  <section class="section features-bg">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label" style="color:var(--accent);">Why Choose Us</span>
+        <h2 class="section-title" style="color:var(--white);">Become a Certified Dental Assistant<br>in Just 10 Weeks!</h2>
+        <p class="section-sub" style="color:rgba(255,255,255,.6);margin:0 auto;">The demand for qualified dental assistants is constantly growing. Our program is fast, affordable, and designed to get you working.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-user-graduate"></i></div>
+          <h3>Real Patient Experience</h3>
+          <p>Unlike many programs, our students work with real patients in an actual dental office setting — not dummies or simulations.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Job Placement Assistance</h3>
+          <p>We assist students in finding real-world job opportunities upon graduation, including externship programs with local practices.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-clock"></i></div>
+          <h3>Accelerated 10-Week Course</h3>
+          <p>Complete your certification in 10 weeks, compared to other programs that take 8–9 months. Get working faster.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-calendar-alt"></i></div>
+          <h3>Flexible Class Schedule</h3>
+          <p>Classes offered in fall, winter, and spring sessions, with Saturday classroom time to fit around your life.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-dollar-sign"></i></div>
+          <h3>Affordable Tuition</h3>
+          <p>We keep tuition rates low to make dental careers accessible to everyone. No financial aid needed — just great value.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-tooth"></i></div>
+          <h3>Full Curriculum Coverage</h3>
+          <p>From reception to X-ray, assisting the dentist to sterilizing equipment — we cover absolutely everything you need.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       CTA BAND
+  ============================ -->
+  <section class="cta-band">
+    <div class="container">
+      <div>
+        <h2>Get Started on Your New Career Today</h2>
+        <p>Join us and let us show you the power of an amazing education in dental assisting.</p>
+      </div>
+      <a href="program/" class="btn btn-white">
+        View Class Info <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================
+       SERVICE AREAS
+  ============================ -->
+  <section class="section areas-section">
+    <div class="container">
+      <span class="section-label">Service Areas</span>
+      <h2 class="section-title">Locally-Owned & Operated</h2>
+      <p class="section-sub">Proudly offering accelerated courses in dental assistantship to Southfield, MI and the surrounding areas:</p>
+      <div class="areas-grid">
+        <ul class="areas-list">
+          <li><i class="fas fa-map-marker-alt"></i> Redford, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Canton, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Farmington, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Dearborn, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Farmington Hills, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Dearborn Heights, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Royal Oak, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Oakland County, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Ferndale, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Wayne County, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Livonia, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Washtenaw County, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Novi, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Genesee County, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Birmingham, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Livingston County, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Detroit, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Macomb County, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Westland, MI</li>
+          <li><i class="fas fa-map-marker-alt"></i> Lapeer County, MI</li>
+        </ul>
+        <div class="areas-img">
+          <img src="wp-content/uploads/500-teaching.jpg" alt="DCMI dental training Michigan" onerror="this.src='https://placehold.co/500x320/065e7a/white?text=Michigan+Service+Area'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       VIDEO SECTION
+  ============================ -->
+  <section class="video-section">
+    <div class="container">
+      <div class="video-grid">
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/1YZMS3YqLq0?rel=0" frameborder="0" allowfullscreen loading="lazy" title="Dental Careers of Michigan Program Overview"></iframe>
+        </div>
+        <div class="video-content">
+          <span class="section-label">Watch & Learn</span>
+          <h2 class="section-title">Get the Skills You Need</h2>
+          <p>Join our 10-week dental assistant course today and learn the valuable skills you need to get a job in the field! Contact us for more information about class schedules or enrollment info.</p>
+          <a href="program/" class="btn btn-primary">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+  ============================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span style="font-family:var(--font-head);font-size:1.3rem;font-weight:700;color:var(--white);">Dental Careers of Michigan</span>
+          <p>Our mission is to get you educated, certified, and working. Providing 10-week intensive dental education courses since 2012.</p>
+          <div class="social-links">
+            <a href="https://www.google.com/maps/place/Dental+Careers+of+Michigan" target="_blank" rel="noopener" aria-label="Google Maps"><i class="fab fa-google"></i></a>
+            <a href="https://www.facebook.com/dentalcareersofmichigan/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h3 class="footer-title">Location & Contact</h3>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <a href="https://goo.gl/maps/976vfjgs2s32" target="_blank" rel="noopener">28437 Greenfield Rd<br>Southfield, MI 48076</a>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <a href="tel:2484231100">(248) 423-1100</a>
+            </li>
+          </ul>
+          <a href="contact-us/" class="footer-btn">Sign Up Today</a>
+        </div>
+
+        <!-- Hours -->
+        <div>
+          <h3 class="footer-title">Business Hours</h3>
+          <table class="footer-hours" width="100%">
+            <tbody>
+              <tr><td>Monday</td><td>8 AM – 5 PM</td></tr>
+              <tr><td>Tuesday</td><td>8 AM – 5 PM</td></tr>
+              <tr><td>Wednesday</td><td>8 AM – 5 PM</td></tr>
+              <tr><td>Thursday</td><td>8 AM – 5 PM</td></tr>
+              <tr><td>Friday</td><td>8 AM – 5 PM</td></tr>
+              <tr><td>Saturday</td><td>8 AM – 5 PM</td></tr>
+              <tr><td>Sunday</td><td style="color:rgba(255,255,255,.3);">Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <div class="container">
+        &copy; 2025 Dental Careers Of Michigan |
+        <a href="terms-and-conditions/">Terms and Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+       JS — Mobile Nav Toggle
+  ============================ -->
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const mobileNav = document.querySelector('.mobile-nav');
+
+    toggle.addEventListener('click', function() {
+      const isOpen = mobileNav.classList.toggle('open');
+      const bars = this.querySelectorAll('span');
+      if (isOpen) {
+        bars[0].style.transform = 'translateY(7px) rotate(45deg)';
+        bars[1].style.opacity = '0';
+        bars[2].style.transform = 'translateY(-7px) rotate(-45deg)';
+      } else {
+        bars.forEach(b => { b.style.transform = ''; b.style.opacity = ''; });
+      }
+    });
+
+    // Close mobile nav on link click
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        toggle.querySelectorAll('span').forEach(b => { b.style.transform = ''; b.style.opacity = ''; });
+      });
+    });
+
+    // Close mobile nav on outside click
+    document.addEventListener('click', function(e) {
+      if (!toggle.contains(e.target) && !mobileNav.contains(e.target)) {
+        mobileNav.classList.remove('open');
+        toggle.querySelectorAll('span').forEach(b => { b.style.transform = ''; b.style.opacity = ''; });
+      }
+    });
+  </script>
+
+</body>
+</html>
